@@ -40,3 +40,15 @@ Train a single fold from Python:
 from scdecomp import train_fold
 train_fold('data/tea', fold_id=0, ckpt_dir='runs/tea/fold_0')
 ```
+
+## Citation
+```bibtex
+@inproceedings{
+dang2026decomposed,
+title={Decomposed Representations Mitigate the Alignment{\textendash}Specificity Trade-off in Multi-Omics},
+author={Thao M. Dang and Feng Jiang and Hehuan Ma and Yuzhi Guo and Jingquan Yan and Haiqing Li and Saiyang Na and Zheng Zheng and Thuc Anh Tran and Jean Gao and Junzhou Huang},
+booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+year={2026},
+url={https://openreview.net/forum?id=tY6lfTLggZ}
+}
+```
