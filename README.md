@@ -41,6 +41,9 @@ from scdecomp import train_fold
 train_fold('data/tea', fold_id=0, ckpt_dir='runs/tea/fold_0')
 ```
 
+## Contact
+For questions about the code or paper, or if you would like to connect, feel free to email Thao M. Dang at [thaomaidang@gmail.com](mailto:thaomaidang@gmail.com).
+
 ## Citation
 ```bibtex
 @inproceedings{
