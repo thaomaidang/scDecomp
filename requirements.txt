@@ -1,0 +1,8 @@
+# Everything needed to run reproduce_scDecomp.ipynb (tested with the versions shown)
+torch>=2.0          # tested 2.8.0 (CUDA 12.8); also trained originally with 2.5.1
+numpy>=1.24         # tested 1.26.4
+pandas>=2.0         # tested 2.1.4
+anndata>=0.10       # tested 0.12.2 (pulls in h5py)
+scikit-learn>=1.3   # tested 1.7.2
+tqdm                # tested 4.66.5
+jupyter
